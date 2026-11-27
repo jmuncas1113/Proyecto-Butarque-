@@ -27,7 +27,7 @@ import androidx.compose.ui.unit.sp
 fun BoxScreenComposable(modifier: Modifier = Modifier) {
     Box(
         modifier = modifier
-            .fillMaxSize()
+            //.fillMaxSize()
             .background(Color(0x5E673AB7)),
         contentAlignment = Alignment.Center
     ) {

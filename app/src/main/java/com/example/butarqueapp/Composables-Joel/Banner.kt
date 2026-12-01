@@ -21,14 +21,13 @@ import androidx.compose.ui.unit.dp
 @Preview(showSystemUi = true)
 @Composable
 fun banner() {
-    Box(modifier = Modifier
-        .fillMaxWidth()
-        .padding(20.dp)
-        .background(Color(0xFFFCFCA3),
-        shape = RoundedCornerShape(20.dp)),
-        contentAlignment = Alignment.TopCenter) {
+    Box() {
 
-            Column(horizontalAlignment = Alignment.CenterHorizontally) {
+            Column(modifier = Modifier
+                //.fillMaxWidth()
+                .padding(horizontal = 16.dp)
+                .background(Color(0xEBF6EB83), RoundedCornerShape(16.dp))
+                .padding(16.dp)) {
                 imagen()
                 texto("Yacimientos arqueológicos y vestigios históricos")
                 boton("Mostrar")

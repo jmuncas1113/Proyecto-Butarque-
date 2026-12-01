@@ -24,9 +24,9 @@ fun ScreenBox(){
     Box(){
         Column(modifier = Modifier
             //.fillMaxWidth()
-            .padding(8.dp)
+            .padding(horizontal = 16.dp)
             .background(Color(0xFFD7DFE4), RoundedCornerShape(16.dp))
-            .padding(10.dp)) {
+            .padding(16.dp)) {
             Imagen()
             Text("Imagen: dibujo propio", fontSize = 12.sp)
             Text("Industria", fontSize = 25.sp, fontWeight = FontWeight.Bold)
